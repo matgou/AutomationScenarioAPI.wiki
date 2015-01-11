@@ -1,4 +1,4 @@
-* [ActiverFenetreSuivanteAction]
+* [[ActiverFenetreSuivanteAction]]
 * <AllerSurLanceurAction>
 * <AttendreAction>
 * <ClickerAction>
