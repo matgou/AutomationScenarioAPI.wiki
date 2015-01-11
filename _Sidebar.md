@@ -1,0 +1,12 @@
+[ActiverFenetreSuivanteAction]<ActiverFenetreSuivanteAction>
+AllerSurLanceurAction
+AttendreAction
+ClickerAction
+CliquerDesktopAction
+LancerApplication
+SaisirTexteAction
+SaisirTexteDesktopAction
+ScreenshotAction
+VerifierImageDesktopAction
+VerifierTexteDansPageAction
+VerifierTitreAction
