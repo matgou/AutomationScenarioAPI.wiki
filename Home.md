@@ -1,6 +1,7 @@
 Welcome to the AutomationScenarioAPI wiki!
 
 Adding dependency in pom.xml :
+
     <dependency>
         <groupId>info.kapable</groupId>
         <artifactId>AutomationScenarioAPI</artifactId>
